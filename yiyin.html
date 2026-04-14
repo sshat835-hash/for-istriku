@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Untuk Kamu</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            color: white;
+        }
+
+        .slide {
+            display: none;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .active {
+            display: flex;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 20px;
+            background-color: white;
+            color: #ff6b81;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff6b81;
+            color: white;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: beat 1s infinite;
+        }
+
+        img {
+            width: 200px;
+            height: auto;
+            border-radius: 15px;
+            margin: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        p {
+            max-width: 500px;
+            line-height: 1.6;
+        }
+
+        @keyframes beat {
+            0% {transform: scale(1);}
+            50% {transform: scale(1.2);}
+            100% {transform: scale(1);}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1 -->
+    <div class="slide active" id="slide1">
+        <h1>Ada sesuatu nih... 👀</h1>
+        <button onclick="nextSlide(1)">klik sayang 💕</button>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" id="slide2">
+        <h1>Ini sayanggg 💙</h1>
+
+        <img src="foto1.jpg" alt="foto kita">
+
+        <p>
+            aku cuma mau bilang makasih banget sama kamu...<br><br>
+
+            semenjak bertemu denganmu, duniaku bener-bener jadi sangat bahagia.<br>
+            hari demi hari kita lewati bersama dengan senyuman, cinta, kasih, dan sayang 💕<br><br>
+
+            aku bersyukur banget dengan adanya kamu di duniaku.<br>
+            kamu wanita tercantik dan termanis yang pernah aku temui,<br>
+            dan yang sangat ingin aku nikahin...<br><br>
+
+            tunggu aku yaa sayang ✨
+        </p>
+
+        <button onclick="nextSlide(2)">lanjut klik ini sayang 💞</button>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" id="slide3">
+        <img src="foto2.jpg" alt="foto kenangan">
+
+        <div class="heart">❤️</div>
+
+        <p>
+            Semoga kita selalu bersama sampai selamanya...<br>
+            aku sangat sayang sama kamu hari ini, detik ini, besok, dan selamanya 💕<br><br>
+
+            karena aku suka banget versi dunia yang ada kamu di dalamnya.<br><br>
+
+            i love you more sayangku, cintaku, duniaku,<br>
+            istriku yang kucintai sepenuh hati ❤️
+        </p>
+
+        <!-- TOMBOL BARU -->
+        <button onclick="nextSlide(3)">sekali lagi sayang 💕</button>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide" id="slide4">
+        <h1>Aku Sayang Kamu ❤️</h1>
+
+        <img src="foto3.jpg" alt="foto spesial kita">
+
+        <p>
+            Terima kasih udah hadir di hidup aku,<br>
+            dan bikin semuanya jadi lebih indah ✨<br><br>
+
+            Tetap sama aku ya... 💙
+        </p>
+
+        <div class="heart">💖</div>
+    </div>
+
+    <script>
+        function nextSlide(current) {
+            document.getElementById("slide" + current).classList.remove("active");
+            document.getElementById("slide" + (current + 1)).classList.add("active");
+        }
+    </script>
+
+</body>
+</html>
